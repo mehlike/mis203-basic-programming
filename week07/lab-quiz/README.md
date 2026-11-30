@@ -11,6 +11,7 @@ TEST
 3. Restock product
 4. Report
 5. Exit
+
 Choose: 1
 
 --- Stock List ---
@@ -38,6 +39,7 @@ Stock: 25
 3. Restock product
 4. Report
 5. Exit
+
 Choose: 2
 Product code: P001
 Quantity: 10
@@ -50,6 +52,7 @@ Product sold.
 3. Restock product
 4. Report
 5. Exit
+   
 Choose: 3
 Product code: P002
 Quantity: 15
@@ -62,6 +65,7 @@ Stock updated.
 3. Restock product
 4. Report
 5. Exit
+   
 Choose: 4
 
 --- Inventory Report ---
@@ -75,6 +79,7 @@ Total inventory value: 1075
 3. Restock product
 4. Report
 5. Exit
+   
 Choose: 5
 Goodbye!
 
