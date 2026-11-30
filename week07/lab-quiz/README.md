@@ -5,6 +5,7 @@ The program can show stock, sell products , add stock and print a report.
 TEST 
 
 --- Inventory Desk ---
+
 1. Show stock
 2. Sell product
 3. Restock product
@@ -13,6 +14,7 @@ TEST
 Choose: 1
 
 --- Stock List ---
+
 Product code: P001
 Name: Notebook
 Price: 50
@@ -30,6 +32,7 @@ Stock: 25
 
 
 --- Inventory Desk ---
+
 1. Show stock
 2. Sell product
 3. Restock product
@@ -41,6 +44,7 @@ Quantity: 10
 Product sold.
 
 --- Inventory Desk ---
+
 1. Show stock
 2. Sell product
 3. Restock product
@@ -52,6 +56,7 @@ Quantity: 15
 Stock updated.
 
 --- Inventory Desk ---
+
 1. Show stock
 2. Sell product
 3. Restock product
@@ -60,9 +65,11 @@ Stock updated.
 Choose: 4
 
 --- Inventory Report ---
+
 Total inventory value: 1075
 
 --- Inventory Desk ---
+
 1. Show stock
 2. Sell product
 3. Restock product
