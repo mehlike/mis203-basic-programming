@@ -148,7 +148,7 @@ Order saved succesfully
 
 1. Show menu
 2. New order
-3. 3. Order history
+3. Order history
 4. Create report
 5. Quit 
 Choose an option: 3
