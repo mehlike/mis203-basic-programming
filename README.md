@@ -80,12 +80,19 @@ TEST:
 
 ====== CAMPUS CAFE ORDER DESK ========
 
+
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 1
+
 
 ---CAMPUS CAFE MENU---
 
@@ -104,12 +111,19 @@ F02 Toast food 90.00 TRY stock: 10
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 2 
+
 Customer name: mehlika
+
 
 ---CAMPUS CAFE MENU---
 
@@ -206,11 +220,17 @@ Order saved succesfully
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 3
+
 
 ---- ORDER HISTORY ----
 
@@ -224,12 +244,19 @@ Total: 355.50 TRY
 
 ====== CAMPUS CAFE ORDER DESK ========
 
+
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 4
+
 
 --- CAMPUS CAFE REPORT ---
 
@@ -258,21 +285,34 @@ Report saved to report.txt.
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit 
+
 Choose an option: 5 
+
 goodbye!
+
 
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 1
+
 
 ---CAMPUS CAFE MENU---
 
@@ -291,12 +331,19 @@ F02 Toast food 90.00 TRY stock: 10
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit 
+
 Choose an option: 2
+
 Customer name: ali
+
 
 ---CAMPUS CAFE MENU---
 
@@ -391,12 +438,19 @@ Order saved succesfully
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 2 
+
 Customer name: ayşe
+
 
 ---CAMPUS CAFE MENU---
 
@@ -513,11 +567,17 @@ Order saved succesfully
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit 
+
 Choose an option: 3
+
 
 ---- ORDER HISTORY ----
 
@@ -548,11 +608,17 @@ Total: 285.00 TRY
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 4
+
 
 --- CAMPUS CAFE REPORT ---
 
@@ -581,11 +647,17 @@ Report saved to report.txt.
 ====== CAMPUS CAFE ORDER DESK ========
 
 1.Show menu
+
 2.New order
+
 3.Order history
+
 4.Create report
+
 5.Quit
+
 Choose an option: 5 
+
 goodbye!
 
 Why Three Files?: I used three files to keep my code organized. The main.py file handles the menu and user choices, cafe.py contains the classes, and storage.py reads and saves data.
