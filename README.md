@@ -69,7 +69,7 @@ CONGRATULATIONS! You guessed the number 3 correctly!
 Why does the order of the rules matter?: Error and range checks must run first to prevent crashes and invalid inputs before any guess is evaluated or attempts are reduced.
 
 
-WEEK 08 - CAMPUS CAFE ORDER DESK
+# WEEK 08 #- CAMPUS CAFE ORDER DESK
 AI Tool used: Cloud and ChatGPT
 
 Prompt used: I asked cloud and chatgpt to help me find and fix errors in my code . I also asked how to make the menu, order and stock systems work correctly. I got help with understanding error messages, testing my code and correcting mistakes.
