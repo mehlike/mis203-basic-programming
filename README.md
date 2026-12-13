@@ -80,11 +80,13 @@ TEST:
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 1
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 1
+
 ---CAMPUS CAFE MENU---
 
 C01 Latte coffee 85.00 TRY stock: 20
@@ -101,11 +103,14 @@ F02 Toast food 90.00 TRY stock: 10
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 2 Customer name: mehlika
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 2 
+Customer name: mehlika
+
 ---CAMPUS CAFE MENU---
 
 C01 Latte coffee 85.00 TRY stock: 20
@@ -200,11 +205,13 @@ Order saved succesfully
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 3
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 3
+
 ---- ORDER HISTORY ----
 
 Order ID: 1
@@ -217,11 +224,13 @@ Total: 355.50 TRY
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 4
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 4
+
 --- CAMPUS CAFE REPORT ---
 
 Total orders: 1
@@ -248,18 +257,23 @@ Report saved to report.txt.
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 5 goodbye!
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit 
+Choose an option: 5 
+goodbye!
+
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 1
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 1
+
 ---CAMPUS CAFE MENU---
 
 C01 Latte coffee 85.00 TRY stock: 19
@@ -276,11 +290,14 @@ F02 Toast food 90.00 TRY stock: 10
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 2 Customer name: ali
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit 
+Choose an option: 2
+Customer name: ali
+
 ---CAMPUS CAFE MENU---
 
 C01 Latte coffee 85.00 TRY stock: 19
@@ -373,11 +390,14 @@ Order saved succesfully
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 2 Customer name: ayşe
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 2 
+Customer name: ayşe
+
 ---CAMPUS CAFE MENU---
 
 C01 Latte coffee 85.00 TRY stock: 19
@@ -492,11 +512,13 @@ Order saved succesfully
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 3
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit 
+Choose an option: 3
+
 ---- ORDER HISTORY ----
 
 Order ID: 1
@@ -525,11 +547,13 @@ Total: 285.00 TRY
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 4
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 4
+
 --- CAMPUS CAFE REPORT ---
 
 Total orders: 3
@@ -556,10 +580,13 @@ Report saved to report.txt.
 
 ====== CAMPUS CAFE ORDER DESK ========
 
-Show menu
-New order
-Order history
-Create report
-Quit Choose an option: 5 goodbye!
+1.Show menu
+2.New order
+3.Order history
+4.Create report
+5.Quit
+Choose an option: 5 
+goodbye!
+
 Why Three Files?: I used three files to keep my code organized. The main.py file handles the menu and user choices, cafe.py contains the classes, and storage.py reads and saves data.
 
